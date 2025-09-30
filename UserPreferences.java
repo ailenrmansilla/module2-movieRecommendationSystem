@@ -1,5 +1,7 @@
 class UserPreferences {
     // instance variables
+
+    // we could add more instances in the future when we update the movie list, like language
     private String preferredGenre;
     private int maxRuntime;
     private String ratingPreference;

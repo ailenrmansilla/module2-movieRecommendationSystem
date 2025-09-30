@@ -3,12 +3,14 @@ import java.util.*;
 // program entry
 public class Main {
     public static void main(String[] args) {
+        // This allows reading an input
         Scanner scanner = new Scanner(System.in);
 
-        // Collect user preferences
+        // Get user preferences
         System.out.println("Welcome to the Movie Recommender!");
         System.out.print("Enter your preferred genre (or 'any'): ");
         String genre = scanner.nextLine(); // we store the input in a genre variable
+        // the input can't be empty
         if (genre.isEmpty()){
             while (genre.isEmpty()){
                 System.out.print("Enter your preferred genre (or 'any'): ");
@@ -46,10 +48,11 @@ public class Main {
         if (recommended.isEmpty()) {
             System.out.println("Sorry, we couldn't find movies that match your preferences.");
         } else {
+            // Print a list of recommended movies based on preferences
             for (Movie movie : recommended) {
                 System.out.println("-" + movie);
             }
         }
 
-        scanner.close();
+        scanner.close(); // when we are done reading inputs
 }}

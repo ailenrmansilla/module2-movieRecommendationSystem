@@ -94,7 +94,7 @@ public class MovieRepository {
                 score++;
             }
 
-            // Keep only movies with the highest score
+            // we keep in the list only movies with the highest score
             if (score > bestScore) {
                 bestMatches.clear();
                 bestMatches.add(movie);

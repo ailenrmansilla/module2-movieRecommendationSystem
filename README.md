@@ -8,7 +8,7 @@ It demonstrate the use of variables, expressions, classes, methods, functions, c
 # Development Environment
 
 This project is coded in Java language.
-I installed Java Coding Pack as well as the Language Support for Java, Gradle for Java, Project Manager for Java, and Debugger for Java.
+I installed OpenJDK, Java Coding Pack as well as the Language Support for Java, Gradle for Java, Project Manager for Java, and Debugger for Java.
 It runs on Visual Studio Code.
 
 # Useful Websites
