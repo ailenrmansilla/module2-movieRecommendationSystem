@@ -1,0 +1,260 @@
+[
+  {
+    "title": "Inside Out 2",
+    "genre": "Animation",
+    "runtime": 104,
+    "rating": "PG"
+  },
+  {
+    "title": "Deadpool & Wolverine",
+    "genre": "Action",
+    "runtime": 128,
+    "rating": "R"
+  },
+  {
+    "title": "Wicked",
+    "genre": "Musical",
+    "runtime": 152,
+    "rating": "PG-13"
+  },
+  {
+    "title": "Moana 2",
+    "genre": "Adventure",
+    "runtime": 120,
+    "rating": "PG"
+  },
+  {
+    "title": "Despicable Me 4",
+    "genre": "Animation",
+    "runtime": 98,
+    "rating": "PG"
+  },
+  {
+    "title": "Mufasa: The Lion King",
+    "genre": "Animation",
+    "runtime": 112,
+    "rating": "PG"
+  },
+  {
+    "title": "Dune: Part Two",
+    "genre": "Sci-Fi",
+    "runtime": 158,
+    "rating": "PG-13"
+  },
+  {
+    "title": "Godzilla x Kong: The New Empire",
+    "genre": "Action",
+    "runtime": 130,
+    "rating": "PG-13"
+  },
+  {
+    "title": "Kung Fu Panda 4",
+    "genre": "Animation",
+    "runtime": 105,
+    "rating": "PG"
+  },
+  {
+    "title": "Sonic the Hedgehog 3",
+    "genre": "Adventure",
+    "runtime": 109,
+    "rating": "PG"
+  },
+  {
+    "title": "Beetlejuice Beetlejuice",
+    "genre": "Comedy",
+    "runtime": 120,
+    "rating": "PG-13"
+  },
+  {
+    "title": "Twisters",
+    "genre": "Action",
+    "runtime": 123,
+    "rating": "PG-13"
+  },
+  {
+    "title": "Bad Boys: Ride or Die",
+    "genre": "Action",
+    "runtime": 115,
+    "rating": "R"
+  },
+  {
+    "title": "Kingdom of the Planet of the Apes",
+    "genre": "Sci-Fi",
+    "runtime": 140,
+    "rating": "PG-13"
+  },
+  {
+    "title": "Venom: The Last Dance",
+    "genre": "Action",
+    "runtime": 135,
+    "rating": "PG-13"
+  },
+  {
+    "title": "Gladiator II",
+    "genre": "Historical",
+    "runtime": 145,
+    "rating": "R"
+  },
+  {
+    "title": "Alien: Romulus",
+    "genre": "Sci-Fi",
+    "runtime": 132,
+    "rating": "R"
+  },
+  {
+    "title": "It Ends with Us",
+    "genre": "Romance",
+    "runtime": 128,
+    "rating": "PG-13"
+  },
+  {
+    "title": "The Wild Robot",
+    "genre": "Animation",
+    "runtime": 97,
+    "rating": "PG"
+  },
+  {
+    "title": "A Quiet Place: Day One",
+    "genre": "Horror",
+    "runtime": 123,
+    "rating": "PG-13"
+  },
+  {
+    "title": "The Garfield Movie",
+    "genre": "Animation",
+    "runtime": 90,
+    "rating": "PG"
+  },
+  {
+    "title": "Juror #2",
+    "genre": "Thriller",
+    "runtime": 115,
+    "rating": "PG-13"
+  },
+  {
+    "title": "September 5",
+    "genre": "Drama",
+    "runtime": 112,
+    "rating": "PG-13"
+  },
+  {
+    "title": "Borderlands",
+    "genre": "Action",
+    "runtime": 125,
+    "rating": "R"
+  },
+  {
+    "title": "Harold and the Purple Crayon",
+    "genre": "Fantasy",
+    "runtime": 105,
+    "rating": "PG"
+  },
+  {
+    "title": "Pilot",
+    "genre": "Drama",
+    "runtime": 118,
+    "rating": "PG-13"
+  },
+  {
+    "title": "Monkey Man",
+    "genre": "Action",
+    "runtime": 130,
+    "rating": "R"
+  },
+  {
+    "title": "Flow",
+    "genre": "Drama",
+    "runtime": 110,
+    "rating": "PG-13"
+  },
+  {
+    "title": "Immaculate",
+    "genre": "Horror",
+    "runtime": 101,
+    "rating": "R"
+  },
+  {
+    "title": "The Watchers",
+    "genre": "Horror",
+    "runtime": 113,
+    "rating": "R"
+  },
+  {
+    "title": "The Zone of Interest",
+    "genre": "Historical",
+    "runtime": 140,
+    "rating": "R"
+  },
+  {
+    "title": "Spy x Family Code: White",
+    "genre": "Animation",
+    "runtime": 105,
+    "rating": "PG-13"
+  },
+  {
+    "title": "Megalopolis",
+    "genre": "Drama",
+    "runtime": 150,
+    "rating": "R"
+  },
+  {
+    "title": "Furiosa",
+    "genre": "Action",
+    "runtime": 142,
+    "rating": "R"
+  },
+  {
+    "title": "The Long Walk",
+    "genre": "Drama",
+    "runtime": 128,
+    "rating": "PG-13"
+  },
+  {
+    "title": "Paddington in Peru",
+    "genre": "Adventure",
+    "runtime": 112,
+    "rating": "PG"
+  },
+  {
+    "title": "The Substance",
+    "genre": "Sci-Fi",
+    "runtime": 124,
+    "rating": "R"
+  },
+  {
+    "title": "Doraemon the Movie: Nobita's Earth Symphony",
+    "genre": "Animation",
+    "runtime": 98,
+    "rating": "PG"
+  },
+  {
+    "title": "Poor Things",
+    "genre": "Drama",
+    "runtime": 140,
+    "rating": "R"
+  },
+  {
+    "title": "Night Swim",
+    "genre": "Horror",
+    "runtime": 98,
+    "rating": "PG-13"
+  },
+  {
+    "title": "I Saw the TV Glow",
+    "genre": "Horror",
+    "runtime": 115,
+    "rating": "R"
+  },
+  {
+    "title": "Rebel Ridge",
+    "genre": "Thriller",
+    "runtime": 110,
+    "rating": "R"
+  },
+  {
+    "title": "Challengers",
+    "genre": "Drama",
+    "runtime": 122,
+    "rating": "PG-13"
+  }
+]
